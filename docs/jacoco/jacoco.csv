@@ -7,8 +7,8 @@ FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.image,Remov
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.image,RenameResult,0,69,4,14,0,6,4,7,0,2
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.image,ImageContentFilter,0,51,0,4,0,12,0,5,0,3
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.image,MetaDataExtractor,10,153,3,17,2,37,3,10,0,3
-FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.image,ImageRenamer,0,12,0,0,0,2,0,4,0,4
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.image,AbstractImageRenamer.RenameDecision,0,9,0,0,0,1,0,1,0,1
+FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.image,ImageRenamer,0,12,0,0,0,2,0,4,0,4
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.exception,RenamingErrorException,0,12,0,0,0,5,0,2,0,2
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.exception,NoFilesFoundException,3,17,1,1,0,5,1,2,0,2
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.exception,InvalidDirectoryException,0,27,0,0,0,10,0,4,0,4
@@ -20,7 +20,7 @@ FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.gui,MainUIW
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.gui,MainUIWindow.new WindowAdapter() {...},21,0,0,0,4,0,2,0,2,0
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.gui,ImageDirectorySelector,269,0,14,0,79,0,21,0,14,0
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.gui,ImageDirectorySelector.new DropTarget() {...},67,0,10,0,21,0,7,0,2,0
-FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.gui,RenameWorker,8,111,1,7,5,25,1,9,0,6
+FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.gui,RenameWorker,8,109,1,7,5,25,1,9,0,6
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.gui,StartupSplash,67,81,6,12,15,28,4,9,0,4
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.gui,HelpWindow,189,0,4,0,46,0,8,0,6,0
 FotoRenamer - rename your photos automatically,de.aikiit.fotorenamer.gui,ProgressBar,174,0,4,0,33,0,7,0,5,0
